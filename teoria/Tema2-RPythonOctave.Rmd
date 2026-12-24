@@ -507,7 +507,7 @@ las cuales claramente son falsas. Esto es lo que nos lleva a concluir que se tra
 Finalmente, si lo que queréis es una comprobación gráfica, la función `plotEqn()` es la que nos servirá en este caso:
 
 ```{r, fig.height=3.2, fig.align='center'}
-plotEqn(A,b, xlim = c(0,2), ylim = c(0,1.5))
+plotEqn(A,b, xlim = c(0,2))
 ```
 
 ## Ejemplo 5
@@ -959,7 +959,7 @@ z3 = (-n3[0]*X - n3[1]*Y - D3)*1./n3[2]
 Finalmente, creamos y dibujamos el correspondiente gráfico 3d
 
 ```{python, eval = F}
-plot3d = plt.figure().gca(projection='3d')
+plot3d = plt.figure().add_subplot(projection='3d')
 plot3d.plot_surface(X,Y,z1, color='red')
 plot3d.plot_surface(X,Y,z2, color='cyan')
 plot3d.plot_surface(X,Y,z3, color='yellow')
@@ -1046,7 +1046,7 @@ z2 = (-n2[0]*X - n2[1]*Y - D2)*1./n2[2]
 z3 = (-n3[0]*X - n3[1]*Y - D3)*1./n3[2]
 
 #Creamos y dibujamos el plot
-plot3d = plt.figure().gca(projection='3d')
+plot3d = plt.figure().add_subplot(projection='3d')
 plot3d.plot_surface(X,Y,z1, color='red')
 plot3d.plot_surface(X,Y,z2, color='cyan')
 plot3d.plot_surface(X,Y,z3, color='yellow')
